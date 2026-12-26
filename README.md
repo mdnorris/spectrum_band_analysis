@@ -2,6 +2,10 @@
 
 Detects which radio channels are occupied by treating a spectrogram as an image and applying computer vision thresholding.
 
+![Spectrogram with bright vertical bands where channels are in use](spectrogram_preview.png)
+
+The spectrogram from the notebook. Frequency runs left to right and time runs top to bottom. Bright vertical bands are stronger signals.
+
 ## How it works
 
 1. Load the spectrogram (`.tif`) with OpenCV and shift its values to start at zero.
